@@ -2,3 +2,7 @@ kerbau
 gajah
 ayam
 kucing
+
+gajah
+harimau
+jerapah
